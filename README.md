@@ -8,15 +8,6 @@ Dans le cas d'une montée en charge, chaque microservice peut être lancé en **
 
 Comme Eureka expose une **API REST**, des microservices écrits dans des langages différents (Java, JavaScript, Python) peuvent tous s'y enregistrer. C'est le cas de notre projet.
 
-## 👥 Équipe
-
-**Classe / Groupe :** 4Actuariat - Groupe 7
-
-- **Racha Khammassi**
-- **Cyrine Boukhit**
-- **Mariem Cherif**
-- **Zeyneb Chouchene**
-
 ## 🎯 Atelier 1 : Implémentation « Eureka server »
 
 ### Objectifs
